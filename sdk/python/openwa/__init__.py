@@ -68,6 +68,8 @@ class OpenWAClient:
         """Internal HTTP request helper. Requires httpx."""
         try:
             import httpx
+import utils.transport
+import utils.session
         except ImportError:
             raise ImportError(
                 "httpx is required for the OpenWA SDK. "
